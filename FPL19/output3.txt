@@ -1,0 +1,5 @@
+Max: 4
+Min: 4
+Mean: 4.00
+Elements at odd indices: 4
+Array after adding 5: 9 9
