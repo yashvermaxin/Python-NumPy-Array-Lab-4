@@ -1,0 +1,5 @@
+Max: 15
+Min: -8
+Mean: 1.83
+Elements at odd indices: 0 -3 0
+Array after adding 5: -3 5 20 2 12 5
